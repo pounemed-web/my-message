@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>برای فائزه و ملینا 🦁</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+
+    font-family: "Vazirmatn", sans-serif;
+    color: #414a37;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at 15% 18%, #fff1b8 0 4%, transparent 5%),
+        radial-gradient(circle at 85% 20%, #d8edbd 0 7%, transparent 8%),
+        linear-gradient(
+            180deg,
+            #b7dc9a 0%,
+            #dceebe 52%,
+            #91bd70 100%
+        );
+}
+
+/* خورشید */
+.sun {
+    position: fixed;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+
+    background: #ffe08a;
+
+    top: 30px;
+    left: 40px;
+
+    box-shadow: 0 0 45px rgba(255, 215, 100, .5);
+}
+
+/* ابرها */
+.cloud {
+    position: fixed;
+    font-size: 55px;
+    opacity: .75;
+
+    animation: cloudMove 16s ease-in-out infinite;
+}
+
+.cloud1 {
+    top: 50px;
+    right: 13%;
+}
+
+.cloud2 {
+    top: 125px;
+    left: 12%;
+    animation-duration: 22s;
+}
+
+@keyframes cloudMove {
+    0%, 100% {
+        transform: translateX(-15px);
+    }
+
+    50% {
+        transform: translateX(20px);
+    }
+}
+
+/* حیوانات */
+.animal {
+    position: fixed;
+    z-index: 2;
+
+    font-size: 65px;
+
+    filter: drop-shadow(0 7px 4px rgba(45, 65, 30, .16));
+
+    animation: animalFloat 3s ease-in-out infinite;
+}
+
+.animal1 {
+    bottom: 8%;
+    left: 6%;
+}
+
+.animal2 {
+    top: 11%;
+    right: 6%;
+    animation-delay: .7s;
+}
+
+.animal3 {
+    bottom: 9%;
+    right: 7%;
+    animation-delay: 1.2s;
+}
+
+.animal4 {
+    top: 12%;
+    left: 7%;
+    animation-delay: 1.8s;
+}
+
+.animal5 {
+    bottom: 3%;
+    left: 45%;
+    font-size: 48px;
+    animation-delay: 2.2s;
+}
+
+@keyframes animalFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+    }
+}
+
+/* برگ‌ها */
+.leaf {
+    position: fixed;
+    font-size: 32px;
+    opacity: .8;
+    z-index: 1;
+}
+
+.leaf1 {
+    top: 18%;
+    right: 3%;
+}
+
+.leaf2 {
+    bottom: 17%;
+    left: 4%;
+}
+
+.leaf3 {
+    bottom: 9%;
+    right: 20%;
+}
+
+/* زمین */
+.ground {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 70px;
+
+    background: #78a957;
+
+    border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+
+    z-index: 0;
+}
+
+/* کارت */
+.card {
+    position: relative;
+    z-index: 5;
+
+    width: min(88%, 540px);
+    min-height: 445px;
+
+    padding: 45px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: rgba(255, 250, 225, .9);
+
+    border: 4px solid rgba(255,255,255,.7);
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 20px 50px rgba(52, 75, 38, .2),
+        0 5px 0 rgba(83, 109, 58, .14);
+
+    backdrop-filter: blur(6px);
+}
+
+/* تزئینات کارت */
+.card::before {
+    content: "🌿";
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 27px;
+}
+
+.card::after {
+    content: "🌿";
+    position: absolute;
+    bottom: 12px;
+    left: 18px;
+    font-size: 27px;
+}
+
+/* مراحل */
+.step {
+    width: 100%;
+    animation: appear .6s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* آیکون */
+.icon {
+    font-size: 58px;
+    margin-bottom: 12px;
+
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* عنوان */
+h1 {
+    margin: 0 0 20px;
+
+    font-size: 27px;
+    font-weight: 600;
+
+    color: #46553a;
+}
+
+/* متن */
+p {
+    margin: 0 auto 28px;
+
+    font-size: 17px;
+    line-height: 2.2;
+
+    color: #59614f;
+}/* دکمه */
+button {
+    border: none;
+    outline: none;
+
+    min-width: 135px;
+
+    padding: 13px 22px;
+    margin: 7px;
+
+    border-radius: 50px;
+
+    background: #6e914f;
+    color: white;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    box-shadow: 0 6px 0 #526f3b;
+
+    transition: all .2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    background: #7da55a;
+
+    box-shadow: 0 9px 0 #526f3b;
+}
+
+button:active {
+    transform: translateY(3px);
+
+    box-shadow: 0 3px 0 #526f3b;
+}
+
+/* دکمه‌های جواب */
+.answer {
+    background: #a47745;
+    box-shadow: 0 6px 0 #795932;
+}
+
+.answer:hover {
+    background: #b68850;
+    box-shadow: 0 9px 0 #795932;
+}
+
+/* پیام نهایی */
+.final-message {
+    font-size: 18px;
+    line-height: 2.5;
+    color: #4d5543;
+}
+
+.signature {
+    margin-top: 20px;
+
+    font-size: 15px;
+    color: #7a836d;
+}
+
+/* موبایل */
+@media (max-width: 600px) {
+
+    .card {
+        width: 90%;
+        min-height: 420px;
+        padding: 38px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .animal {
+        font-size: 46px;
+    }
+
+    .animal5 {
+        display: none;
+    }
+
+    .sun {
+        width: 85px;
+        height: 85px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- طبیعت -->
+<div class="sun"></div>
+
+<div class="cloud cloud1">☁️</div>
+<div class="cloud cloud2">☁️</div>
+
+<div class="leaf leaf1">🌿</div>
+<div class="leaf leaf2">🍃</div>
+<div class="leaf leaf3">🌿</div>
+
+<!-- حیوانات -->
+<div class="animal animal1">🦁</div>
+<div class="animal animal2">🦒</div>
+<div class="animal animal3">🐘</div>
+<div class="animal animal4">🦓</div>
+<div class="animal animal5">🐒</div>
+
+<!-- زمین -->
+<div class="ground"></div>
+
+
+<!-- کارت اصلی -->
+<div class="card">
+
+    <!-- مرحله اول -->
+    <div class="step" id="step1">
+
+        <div class="icon">🦁</div>
+
+        <h1>
+            سلااام فائزه جون و
+            <br>
+            ملینااا جون 🤍
+        </h1>
+
+        <p>
+            این سایت رو خودم ساختم :)
+        </p>
+
+        <button onclick="nextStep(2)">
+            ادامه 🌿
+        </button>
+
+    </div>
+
+
+    <!-- مرحله دوم -->
+    <div class="step hidden" id="step2">
+
+        <div class="icon">🦒</div>
+
+        <h1>
+            حالتون چطوره؟؟
+        </h1>
+
+        <p>
+            یه جواب صادقانه بدین 👀
+        </p>
+
+        <button class="answer" onclick="nextStep(3)">
+            بدون تو خوب نیستیم
+        </button>
+
+        <button class="answer" onclick="nextStep(3)">
+            معلومه که بدون تو خوب نیستیم
+        </button>
+
+    </div>
+
+
+    <!-- مرحله سوم -->
+    <div class="step hidden" id="step3">
+
+        <div class="icon">🐒</div>
+
+        <h1>
+            آماده‌ای یه چیزی بگم؟
+        </h1>
+
+        <p>
+            فقط یه چیز کوچیک...
+        </p>
+
+        <button onclick="nextStep(4)">
+            بعله 🥹
+        </button>
+
+    </div>
+
+
+    <!-- مرحله چهارم -->
+    <div class="step hidden" id="step4">
+
+        <div class="icon">🦓</div>
+
+        <p class="final-message">
+
+            می‌خواستم بگم شاید دیگه
+            <br>
+            مثل قبل پیشتون نباشم،
+            <br><br>
+
+            ولی ممنونم بابت تمام لحظه‌هایی
+            <br>
+            که کنارتون زندگی کردم و خندیدم.
+            <br><br>
+
+            مراقب خودتون باشید،
+            <br>
+            پت و مت 🤍
+
+        </p>
+
+        <div class="signature">
+            🐾 با کلی خاطره خوب...
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function nextStep(number) {
+
+    document.querySelectorAll(".step").forEach(function(step) {
+        step.classList.add("hidden");
+    });
+
+    document
+        .getElementById("step" + number)
+        .classList.remove("hidden");
+}
+
+</script>
+
+</body>
+</html>
